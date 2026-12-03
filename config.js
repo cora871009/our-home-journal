@@ -8,6 +8,6 @@ export const firebaseConfig = {
 };
 
 export const editorUids = [
-  "PASTE_UID_1",
-  "PASTE_UID_2"
+  "De5yJO5ffRVBCgQ8Xok3dJ2BynC2",
+  "ElrCZzTmE3QW29gP63AmhDXmg4u2"
 ];
